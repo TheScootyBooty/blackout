@@ -1,0 +1,63 @@
+name: Bug report
+description: Something in Blackout doesn't work as described.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. For security problems, use the repo's Security tab instead (see SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: Blackout version
+      description: From the release you downloaded, or "built from source" with the commit.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and build
+      description: Run `winver` to see it.
+      placeholder: "Windows 11 23H2 (22631.4460)"
+    validations:
+      required: true
+  - type: input
+    id: monitors
+    attributes:
+      label: Monitors
+      description: How many, their resolutions and scaling, and how they're arranged.
+      placeholder: "2 monitors: 2560x1440 at 100% (main), 1920x1080 at 125% to the left"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start Blackout
+        2. Press Ctrl+Alt+B
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Include any error message, and screenshots if they help.
+    validations:
+      required: true
+  - type: dropdown
+    id: hotkey-warning
+    attributes:
+      label: Did the "Ctrl+Alt+B is already used" warning appear at startup?
+      options:
+        - "No"
+        - "Yes"
+        - "Not sure"
