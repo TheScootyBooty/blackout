@@ -1,0 +1,16 @@
+# Normalize text files in the repo; check out with the endings each type needs.
+* text=auto
+
+# Windows files keep CRLF. cmd.exe can misparse batch files with LF endings.
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.cs  text eol=crlf
+
+*.sh  text eol=lf
+*.yml text eol=lf
+*.md  text eol=lf
+
+*.png binary
+*.gif binary
+*.ico binary
+*.exe binary
